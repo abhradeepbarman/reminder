@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#262626"/>
+      <stop offset="1" stop-color="#141414"/>
+    </linearGradient>
+    <linearGradient id="bell" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fde047"/>
+      <stop offset="1" stop-color="#facc15"/>
+    </linearGradient>
+  </defs>
+  <rect x="64" y="64" width="896" height="896" rx="200" fill="url(#bg)"/>
+  <rect x="64.5" y="64.5" width="895" height="895" rx="199.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+  <!-- bell -->
+  <g transform="translate(512 460)">
+    <path fill="url(#bell)" d="M0,-262 c22,0 40,18 40,40 v14 c104,22 172,112 172,222 v96 c0,40 22,70 62,104 c14,12 6,36 -13,36 h-522 c-19,0 -27,-24 -13,-36 c40,-34 62,-64 62,-104 v-96 c0,-110 68,-200 172,-222 v-14 c0,-22 18,-40 40,-40 z"/>
+    <path fill="url(#bell)" d="M-82,286 h164 c0,45 -37,82 -82,82 s-82,-37 -82,-82 z"/>
+  </g>
+</svg>
